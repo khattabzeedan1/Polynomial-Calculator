@@ -1,0 +1,16 @@
+# Eclipse internal configuration files
+.metadata/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~
+.link_to_grails_plugins
+.loadpath
+.project
+.classpath
+.settings/
+
+# External JARs (We will document them in README)
+*.jar
